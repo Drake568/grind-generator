@@ -1,0 +1,824 @@
+'1':
+  type: chat-stripped
+  variable: "Come join me as I start the quests at /warp grind"
+  name: Daily - Very Chatty (Permanent Daily Quest)
+  required-progress: 1
+  points: 10
+  item:
+    material: paper
+    name: '&a⛏ &lQUEST: &fVery Chatty (Permanent Daily Quest)'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must say'
+    - '&7▶ &6Come join me as I start the quests at /warp grind &7◀'
+    - '&7in chat.'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+# '2':
+#   type: swim
+#   name: Daily - Swim Champ
+#   required-progress: 500
+#   points: 10
+#   item:
+#     material: heart_of_the_sea
+#     name: '&a⛏ &lQUEST: &fSwim Champ'
+#     lore:
+#     - ''
+#     - '&8■ &7To complete this quest, you must'
+#     - '&7swim &6%required_progress%x Blocks'
+#     - ''
+#     - '&aⓘ &lINFORMATION'
+#     - '&8■ &7Points: &f10x'
+#     - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'83':
+  type: smelt
+  variable: copper_ingot
+  name: Daily - Copper Smelter
+  required-progress: 128
+  points: 10
+  item:
+    material: copper_ingot
+    name: '&a⛏ &lQUEST: &fCopper Smelter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7smelt &6%required_progress%x Raw Copper'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'84':
+  type: shopguiplus_sell
+  variable: lapis_lazuli
+  name: Daily - Lapis Merchant
+  required-progress: 256
+  points: 10
+  item:
+    material: lapis_lazuli
+    name: '&a⛏ &lQUEST: &fLapis Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Lapis Lazuli &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+# ── Coral Block Sell (85–89) ──────────────────────────────────────
+'85':
+  type: shopguiplus_sell
+  variable: brain_coral_block
+  name: Daily - Brain Coral Block Merchant
+  required-progress: 32
+  points: 10
+  item:
+    material: brain_coral_block
+    name: '&a⛏ &lQUEST: &fBrain Coral Block Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Brain Coral Blocks &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'86':
+  type: shopguiplus_sell
+  variable: bubble_coral_block
+  name: Daily - Bubble Coral Block Merchant
+  required-progress: 32
+  points: 10
+  item:
+    material: bubble_coral_block
+    name: '&a⛏ &lQUEST: &fBubble Coral Block Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Bubble Coral Blocks &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'87':
+  type: shopguiplus_sell
+  variable: fire_coral_block
+  name: Daily - Fire Coral Block Merchant
+  required-progress: 32
+  points: 10
+  item:
+    material: fire_coral_block
+    name: '&a⛏ &lQUEST: &fFire Coral Block Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Fire Coral Blocks &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'88':
+  type: shopguiplus_sell
+  variable: horn_coral_block
+  name: Daily - Horn Coral Block Merchant
+  required-progress: 32
+  points: 10
+  item:
+    material: horn_coral_block
+    name: '&a⛏ &lQUEST: &fHorn Coral Block Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Horn Coral Blocks &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'89':
+  type: shopguiplus_sell
+  variable: tube_coral_block
+  name: Daily - Tube Coral Block Merchant
+  required-progress: 32
+  points: 10
+  item:
+    material: tube_coral_block
+    name: '&a⛏ &lQUEST: &fTube Coral Block Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Tube Coral Blocks &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+# ── Coral Sell (90–94) ────────────────────────────────────────────
+'90':
+  type: shopguiplus_sell
+  variable: brain_coral
+  name: Daily - Brain Coral Merchant
+  required-progress: 32
+  points: 10
+  item:
+    material: brain_coral
+    name: '&a⛏ &lQUEST: &fBrain Coral Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Brain Coral &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'91':
+  type: shopguiplus_sell
+  variable: bubble_coral
+  name: Daily - Bubble Coral Merchant
+  required-progress: 32
+  points: 10
+  item:
+    material: bubble_coral
+    name: '&a⛏ &lQUEST: &fBubble Coral Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Bubble Coral &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'92':
+  type: shopguiplus_sell
+  variable: fire_coral
+  name: Daily - Fire Coral Merchant
+  required-progress: 32
+  points: 10
+  item:
+    material: fire_coral
+    name: '&a⛏ &lQUEST: &fFire Coral Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Fire Coral &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'93':
+  type: shopguiplus_sell
+  variable: horn_coral
+  name: Daily - Horn Coral Merchant
+  required-progress: 32
+  points: 10
+  item:
+    material: horn_coral
+    name: '&a⛏ &lQUEST: &fHorn Coral Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Horn Coral &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'94':
+  type: shopguiplus_sell
+  variable: tube_coral
+  name: Daily - Tube Coral Merchant
+  required-progress: 32
+  points: 10
+  item:
+    material: tube_coral
+    name: '&a⛏ &lQUEST: &fTube Coral Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Tube Coral &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+# ── Coral Fan Break (95–99) ───────────────────────────────────────
+'95':
+  type: block-break
+  variable: brain_coral_fan OR brain_coral_wall_fan
+  name: Daily - Brain Coral Fan Breaker
+  required-progress: 64
+  whitelisted-worlds:
+  - resource_world
+  - spawn
+  points: 10
+  item:
+    material: brain_coral_fan
+    name: '&a⛏ &lQUEST: &fBrain Coral Fan Breaker'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7break &6%required_progress%x Brain Coral Fans'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on'
+    - '&d&oThe Resource World and Zone'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'96':
+  type: block-break
+  variable: bubble_coral_fan OR bubble_coral_wall_fan
+  name: Daily - Bubble Coral Fan Breaker
+  required-progress: 64
+  whitelisted-worlds:
+  - resource_world
+  - spawn
+  points: 10
+  item:
+    material: bubble_coral_fan
+    name: '&a⛏ &lQUEST: &fBubble Coral Fan Breaker'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7break &6%required_progress%x Bubble Coral Fans'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on'
+    - '&d&oThe Resource World and Zone'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'97':
+  type: block-break
+  variable: fire_coral_fan OR fire_coral_wall_fan
+  name: Daily - Fire Coral Fan Breaker
+  required-progress: 64
+  whitelisted-worlds:
+  - resource_world
+  - spawn
+  points: 10
+  item:
+    material: fire_coral_fan
+    name: '&a⛏ &lQUEST: &fFire Coral Fan Breaker'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7break &6%required_progress%x Fire Coral Fans'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on'
+    - '&d&oThe Resource World and Zone'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'98':
+  type: block-break
+  variable: horn_coral_fan OR horn_coral_wall_fan
+  name: Daily - Horn Coral Fan Breaker
+  required-progress: 64
+  whitelisted-worlds:
+  - resource_world
+  - spawn
+  points: 10
+  item:
+    material: horn_coral_fan
+    name: '&a⛏ &lQUEST: &fHorn Coral Fan Breaker'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7break &6%required_progress%x Horn Coral Fans'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on'
+    - '&d&oThe Resource World and Zone'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'99':
+  type: block-break
+  variable: tube_coral_fan OR tube_coral_wall_fan
+  name: Daily - Tube Coral Fan Breaker
+  required-progress: 64
+  whitelisted-worlds:
+  - resource_world
+  - spawn
+  points: 10
+  item:
+    material: tube_coral_fan
+    name: '&a⛏ &lQUEST: &fTube Coral Fan Breaker'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7break &6%required_progress%x Tube Coral Fans'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on'
+    - '&d&oThe Resource World and Zone'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+# ── Remaining Quests (100–117) ────────────────────────────────────
+'100':
+  type: block-break
+  variable: magma_block
+  name: Daily - Magma Block Driller
+  required-progress: 128
+  whitelisted-worlds:
+  - world_nether
+  - spawn
+  points: 10
+  item:
+    material: magma_block
+    name: '&a⛏ &lQUEST: &fMagma Block Driller'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7break &6%required_progress%x Magma Blocks'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on'
+    - '&d&oThe Nether and Resource Zone'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'101':
+  type: block-break
+  variable: brown_mushroom_block OR red_mushroom_block
+  name: Daily - Mushroom Smasher
+  required-progress: 128
+  points: 10
+  item:
+    material: red_mushroom_block
+    name: '&a⛏ &lQUEST: &fMushroom Smasher'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7break &6%required_progress%x Brown &7or &6Red Mushroom Blocks'
+    - '&7&o(The giant mushroom blocks, not the small ones!)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'102':
+  type: block-break
+  variable: mangrove_roots
+  name: Daily - Roots Remover
+  required-progress: 128
+  whitelisted-worlds:
+  - resource_world
+  - spawn
+  points: 10
+  item:
+    material: mangrove_roots
+    name: '&a⛏ &lQUEST: &fRoots Remover'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7break &6%required_progress%x Mangrove Roots'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on'
+    - '&d&oThe Resource World and Zone'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'104':
+  type: block-break
+  variable: mycelium OR rooted_dirt OR coarse_dirt OR podzol
+  name: Daily - Dirt Digger
+  required-progress: 256
+  whitelisted-worlds:
+  - resource_world
+  - spawn
+  points: 10
+  item:
+    material: mycelium
+    name: '&a⛏ &lQUEST: &fDirt Digger'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7break &6%required_progress%x Mycelium &7or &6Rooted Dirt,'
+    - '&6Coarse Dirt &7or &6Podzol'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on'
+    - '&d&oThe Resource World and Zone'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'106':
+  type: harvest-crops
+  variable:
+    root: carrots{age:7}
+  name: Daily - Carrot Planter
+  required-progress: 256
+  points: 10
+  item:
+    material: carrot
+    name: '&a⛏ &lQUEST: &fCarrot Planter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7harvest/break &6%required_progress%x Fully Grown Carrots'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'107':
+  type: block-break
+  variable: calcite
+  name: Daily - Calcite Miner
+  required-progress: 128
+  whitelisted-worlds:
+  - resource_world
+  - spawn
+  points: 10
+  item:
+    material: calcite
+    name: '&a⛏ &lQUEST: &fCalcite Miner'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7mine &6%required_progress%x Calcite'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on'
+    - '&d&oThe Resource World and Zone'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'108':
+  type: block-break
+  variable: bamboo
+  name: Daily - Bamboo Harvester
+  required-progress: 512
+  whitelisted-worlds:
+  - resource_world
+  - spawn
+  points: 10
+  item:
+    material: bamboo
+    name: '&a⛏ &lQUEST: &fBamboo Harvester'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7break &6%required_progress%x Bamboo'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on'
+    - '&d&oThe Resource World and Zone'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'109':
+  type: craft
+  variable: bamboo_block
+  name: Daily - Bamboo Block Crafter
+  required-progress: 128
+  points: 10
+  item:
+    material: bamboo_block
+    name: '&a⛏ &lQUEST: &fBamboo Block Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x Blocks of Bamboo'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'110':
+  type: craft
+  variable: bricks
+  name: Daily - Brickmaker
+  required-progress: 256
+  points: 10
+  item:
+    material: bricks
+    name: '&a⛏ &lQUEST: &fBrickmaker'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x Bricks'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'111':
+  type: craft
+  variable: nether_bricks OR red_nether_bricks
+  name: Daily - Nether Brickwork
+  required-progress: 512
+  points: 10
+  item:
+    material: nether_bricks
+    name: '&a⛏ &lQUEST: &fNether Brickwork'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x Nether Bricks &7(regular or red)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'113':
+  type: block-place
+  variable: leaf_litter
+  name: Daily - Litter the Ground
+  required-progress: 128
+  whitelisted-worlds:
+  - resource_world
+  points: 10
+  item:
+    material: leaf_litter
+    name: '&a⛏ &lQUEST: &fLitter the Ground'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7place &6%required_progress%x Leaf Litter'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on'
+    - '&d&oThe Resource World'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'116':
+  type: craft
+  variable: writable_book
+  name: Daily - Storyteller
+  required-progress: 32
+  points: 10
+  item:
+    material: writable_book
+    name: '&a⛏ &lQUEST: &fStoryteller'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x Books & Quills'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'117':
+  type: shopguiplus_sell
+  variable: rabbit_foot
+  name: Daily - Lucky Rabbit Merchant
+  required-progress: 32
+  points: 10
+  item:
+    material: rabbit_foot
+    name: '&a⛏ &lQUEST: &fLucky Rabbit Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sell &6%required_progress%x Rabbit Feet &7at /shop.'
+    - '&7&o(To bulk sell, you can use /sellgui)'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'118':
+  type: craft
+  variable: white_dye OR light_gray_dye OR gray_dye OR black_dye
+  name: Daily - Neutral Dye Crafter
+  required-progress: 512
+  points: 10
+  item:
+    material: white_dye
+    name: '&a⛏ &lQUEST: &fNeutral Dye Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x White &7or &6Light Gray'
+    - '&7or &6Gray &7or &6Black Dye'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'119':
+  type: craft
+  variable: red_dye OR brown_dye
+  name: Daily - Warm Earth Dye Crafter
+  required-progress: 512
+  points: 10
+  item:
+    material: red_dye
+    name: '&a⛏ &lQUEST: &fWarm Earth Dye Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x &6Red &7or &6Brown Dye'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'120':
+  type: craft
+  variable: orange_dye OR yellow_dye OR lime_dye OR green_dye
+  name: Daily - Warm Bright Dye Crafter
+  required-progress: 512
+  points: 10
+  item:
+    material: yellow_dye
+    name: '&a⛏ &lQUEST: &fWarm Bright Dye Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x &6Orange &7or &6Yellow'
+    - '&7or &6Lime &7or &6Green Dye'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'121':
+  type: craft
+  variable: cyan_dye OR light_blue_dye OR blue_dye
+  name: Daily - Cool Dye Crafter
+  required-progress: 512
+  points: 10
+  item:
+    material: cyan_dye
+    name: '&a⛏ &lQUEST: &fCool Dye Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x Cyan &7or &6Light Blue'
+    - '&7or &6Blue Dye'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'122':
+  type: craft
+  variable: purple_dye OR magenta_dye OR pink_dye
+  name: Daily - Pastel Dye Crafter
+  required-progress: 512
+  points: 10
+  item:
+    material: magenta_dye
+    name: '&a⛏ &lQUEST: &fPastel Dye Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x Purple &7or &6Magenta'
+    - '&7or &6Pink Dye'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'123':
+  type: craft
+  variable: white_terracotta OR light_gray_terracotta OR gray_terracotta OR black_terracotta
+  name: Daily - Neutral Terracotta Crafter
+  required-progress: 256
+  points: 10
+  item:
+    material: white_terracotta
+    name: '&a⛏ &lQUEST: &fNeutral Terracotta Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x White &7or &6Light Gray'
+    - '&7or &6Gray &7or &6Black Terracotta'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'124':
+  type: craft
+  variable: red_terracotta OR brown_terracotta
+  name: Daily - Warm Earth Terracotta Crafter
+  required-progress: 256
+  points: 10
+  item:
+    material: red_terracotta
+    name: '&a⛏ &lQUEST: &fWarm Earth Terracotta Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x Red &7or &6Brown Terracotta'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'125':
+  type: craft
+  variable: orange_terracotta OR yellow_terracotta OR lime_terracotta OR green_terracotta
+  name: Daily - Warm Bright Terracotta Crafter
+  required-progress: 256
+  points: 10
+  item:
+    material: yellow_terracotta
+    name: '&a⛏ &lQUEST: &fWarm Bright Terracotta Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x Orange &7or &6Yellow'
+    - '&7or &6Lime &7or &6Green Terracotta'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'126':
+  type: craft
+  variable: cyan_terracotta OR light_blue_terracotta OR blue_terracotta
+  name: Daily - Cool Terracotta Crafter
+  required-progress: 256
+  points: 10
+  item:
+    material: cyan_terracotta
+    name: '&a⛏ &lQUEST: &fCool Terracotta Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x Cyan &7or &6Light Blue'
+    - '&7or &6Blue Terracotta'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'127':
+  type: craft
+  variable: purple_terracotta OR magenta_terracotta OR pink_terracotta
+  name: Daily - Pastel Terracotta Crafter
+  required-progress: 256
+  points: 10
+  item:
+    material: magenta_terracotta
+    name: '&a⛏ &lQUEST: &fPastel Terracotta Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft &6%required_progress%x Purple &7or &6Magenta'
+    - '&7or &6Pink Terracotta'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'128':
+  type: excellentcrates_open
+  variable: vote_party_crate
+  name: Daily - Vote Crate Looter
+  required-progress: 1
+  points: 10
+  item:
+    material: TRIPWIRE_HOOK
+    name: '&a⛏ &lQUEST: &fVote Party Crate Looter'
+    lore:
+    - ""
+    - '&8■ &7To complete this quest, you must'
+    - '&7open &6%required_progress%x Vote Party Crate &7at &2/crates'
+    - ''
+    - '&aⓘ &lINFORMATION'
+    - '&8■ &7Points: &f10x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+actions-version: 2

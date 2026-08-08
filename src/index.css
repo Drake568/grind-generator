@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink-950: #0b0d12;
+  --color-ink-900: #11141b;
+  --color-ink-850: #161a23;
+  --color-ink-800: #1c2029;
+  --color-ink-700: #262b36;
+  --color-ink-600: #343a48;
+  --color-ink-400: #6b7280;
+  --color-ink-200: #b6bcc9;
+  --color-ink-50: #eef1f6;
+  --color-grass-400: #6ec24a;
+  --color-grass-500: #55a630;
+  --color-gold-400: #ffc857;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ink-950);
+  color: var(--color-ink-50);
+  font-family: ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Minecraft item tooltips render in a pixel-ish mono face. */
+.mc-font {
+  font-family: 'Minecraftia', ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 14px;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+}
+
+.mc-tooltip {
+  background: #100010f2;
+  border: 2px solid #2b0a5c;
+  outline: 1px solid #100010;
+}
+
+input,
+select,
+textarea {
+  color-scheme: dark;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink-700);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}

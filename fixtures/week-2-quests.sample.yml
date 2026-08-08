@@ -1,0 +1,202 @@
+'2_1':
+  type: kill-mob
+  variable: hoglin OR zoglin
+  name: Week 2 - Nether Beast Hunter
+  required-progress: 3000
+  points: 50
+  item:
+    material: hoglin_spawn_egg
+    name: '{#27F5B0}⛏ &lQUEST: &f&lNether Beast Hunter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7slay {#F5E027}%required_progress%x Hoglins &7or {#F5E027}Zoglins.'
+    - ''
+    - '{#27F5B0}ⓘ &lINFORMATION'
+    - '&8■ &7Points: &f50x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'2_2':
+  name: Week 2 - Squid Ink farmer
+  type: kill-mob
+  variable: squid OR glow_squid
+  required-progress: 1001
+  points: 50
+  info:
+  - '&7Slay {#F5E027}1001x Squid &7or {#F5E027}Glow Squid'
+  item:
+    material: ink_sac
+    name: '{#27F5B0}⛏ &lQUEST: &f&lSquid Ink Merchant'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7Slay {#F5E027}1001x Squid &7or {#F5E027}Glow Squid'
+    - ''
+    - '{#27F5B0}ⓘ &lINFORMATION'
+    - '&8■ &7Points: &f50x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'2_3':
+  type: sneak
+  name: Week 2 - End Sneak
+  required-progress: 10000
+  points: 50
+  whitelisted-worlds:
+  - world_the_end
+  item:
+    material: chorus_flower
+    name: '{#27F5B0}⛏ &lQUEST: &f&lEnd Sneak'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7sneak {#F5E027}%required_progress%x &7in The End.'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works in &a&oThe End'
+    - ''
+    - '&4[&c!&4] &c&oSome speed items may not work in this quest!'
+    - ''
+    - '{#27F5B0}ⓘ &lINFORMATION'
+    - '&8■ &7Points: &f50x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'2_4':
+  type: block-place
+  variable: white_wool OR orange_wool OR magenta_wool OR light_blue_wool OR yellow_wool
+    OR lime_wool OR pink_wool OR gray_wool OR light_gray_wool OR cyan_wool OR purple_wool
+    OR blue_wool OR brown_wool OR green_wool OR red_wool OR black_wool
+  name: Week 2 - Wool Weaver
+  required-progress: 5000
+  points: 50
+  whitelisted-worlds:
+  - resource_world
+  item:
+    material: white_wool
+    name: '{#27F5B0}⛏ &lQUEST: &f&lWool Weaver'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7place {#F5E027}%required_progress%x any Color of Wool.'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works on &a&oResource World'
+    - '&8■ &7Go to Resource World: &2/resourceworld'
+    - ''
+    - '{#27F5B0}ⓘ &lINFORMATION'
+    - '&8■ &7Points: &f50x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'2_5':
+  type: kill-mob
+  variable: ender_dragon
+  name: Week 2 - Dragon Slayer
+  required-progress: 10
+  points: 50
+  whitelisted-worlds:
+  - world_the_end
+  item:
+    material: dragon_egg
+    name: '{#27F5B0}⛏ &lQUEST: &f&lDragon Slayer'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7slay {#F5E027}%required_progress%x Ender Dragons.'
+    - ''
+    - '&4[&c!&4] &c&oThis quest only works in &a&oThe End'
+    - ''
+    - '{#27F5B0}ⓘ &lINFORMATION'
+    - '&8■ &7Points: &f50x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'2_6':
+  type: block-break
+  variable: melon
+  name: Week 2 - Melon Smasher
+  required-progress: 3000
+  points: 50
+  item:
+    material: melon
+    name: '{#27F5B0}⛏ &lQUEST: &f&lMelon Smasher'
+    lore:
+    - ""
+    - '&8■ &7To complete this quest, you must'
+    - '&7break {#F5E027}%required_progress%x Melons.'
+    - ''
+    - '{#27F5B0}ⓘ &lINFORMATION'
+    - '&8■ &7Points: &f50x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'2_7':
+  name: Week 2 - Quartz Block Crafter
+  steps:
+    '1':
+      type: block-break
+      variable: nether_quartz_ore
+      required-progress: 8000
+      points: 25
+      info:
+      - '&7Break/Mine {#F5E027}8000x Nether Quartz Ore'
+    '2':
+      type: craft
+      variable: quartz_block
+      required-progress: 2000
+      points: 25
+      info:
+      - '&7Craft {#F5E027}2000x Quartz Blocks'
+  item:
+    material: quartz_block
+    name: '{#27F5B0}⛏ &lQUEST: &f&lQuartz Block Crafter &7(&e%step%&7/&6%steps%&7)'
+    lore:
+    - ''
+    - '{#27F5B0}&l%steps% Step Quest'
+    - '&8■ &7Step #1: &7Break/Mine {#F5E027}8000x Nether Quartz Ore'
+    - '&8■ &7Step #2: &7Craft {#F5E027}2000x Quartz Blocks'
+    - ''
+    - '&8■ &aCurrent Quest: %info%'
+    - ''
+    - '{#27F5B0}ⓘ &lINFORMATION'
+    - '&8■ &7Points: &f50x &7(25x each)'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'2_8':
+  type: excellentcrates_open
+  variable: mythical_crate
+  name: Week 2 - Mythical Crate Looter
+  required-progress: 10
+  points: 50
+  item:
+    material: TRIAL_KEY
+    name: '{#27F5B0}⛏ &lQUEST: &f&lMythical Crate Looter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7open {#F5E027}%required_progress%x Mythical Crates &7at &2/crates'
+    - ''
+    - '{#27F5B0}ⓘ &lINFORMATION'
+    - '&8■ &7Points: &f50x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'2_9':
+  type: craft
+  variable: firework_rocket
+  name: Week 2 - Firework Crafter
+  required-progress: 3000
+  points: 50
+  item:
+    material: firework_rocket
+    name: '{#27F5B0}⛏ &lQUEST: &f&lFirework Crafter'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7craft {#F5E027}%required_progress%x Firework Rockets.'
+    - ''
+    - '{#27F5B0}ⓘ &lINFORMATION'
+    - '&8■ &7Points: &f50x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+'2_10':
+  type: swim
+  name: Week 2 - Ocean Marathoner
+  required-progress: 15000
+  points: 50
+  item:
+    material: nautilus_shell
+    name: '{#27F5B0}⛏ &lQUEST: &f&lOcean Marathoner'
+    lore:
+    - ''
+    - '&8■ &7To complete this quest, you must'
+    - '&7swim {#F5E027}%required_progress%x Blocks.'
+    - ''
+    - '{#27F5B0}ⓘ &lINFORMATION'
+    - '&8■ &7Points: &f50x'
+    - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+actions-version: 2

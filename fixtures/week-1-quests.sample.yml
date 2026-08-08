@@ -1,0 +1,223 @@
+quests:
+  mar_1:
+    type: playtime
+    name: Marathon - The 70-Hour Hero
+    required-progress: 252000
+    points: 200
+    item:
+      material: paper
+      name: '{#FF9E3D}⛏ &lMARATHON QUEST: &f&lThe 70-Hour Hero'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7play {#FFD166}%required_progress%x 5-second ticks'
+      - ''
+      - '{#FF9E3D}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f200x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  mar_2:
+    type: block-break
+    name: Marathon - Block breaker
+    required-progress: 15000
+    points: 200
+    item:
+      material: paper
+      name: '{#FF9E3D}⛏ &lMARATHON QUEST: &f&lBlock breaker'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7break {#FFD166}%required_progress%x blocks'
+      - ''
+      - '{#FF9E3D}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f250x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  mar_3:
+    type: block-place
+    name: Marathon - Bob the Builder
+    required-progress: 10000
+    points: 200
+    item:
+      material: paper
+      name: '{#FF9E3D}⛏ &lMARATHON QUEST: &f&lBob the Builder'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7place {#FFD166}%required_progress%x blocks'
+      - ''
+      - '{#FF9E3D}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f200x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  mar_4:
+    type: sprint
+    name: Marathon - Marathoner
+    required-progress: 40000
+    points: 250
+    item:
+      material: paper
+      name: '{#FF9E3D}⛏ &lMARATHON QUEST: &f&lMarathoner'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7sprint {#FFD166}%required_progress%x Blocks'
+      - ''
+      - '{#FF9E3D}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f250x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  mar_5:
+    type: votifier_vote
+    name: Marathon - Model Citizen
+    required-progress: 15
+    points: 200
+    item:
+      material: paper
+      name: '{#FF9E3D}⛏ &lMARATHON: &f&lModel Citizen'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7vote {#FFD166}%required_progress%x times'
+      - ''
+      - '{#FF9E3D}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f250x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  '1_1':
+    type: block-break
+    variable: birch_log OR cherry_log OR dark_oak_log OR jungle_log OR mangrove_log OR oak_log OR acacia_log OR pale_oak_log OR spruce_log
+    name: Week 1 - Tree puncher
+    required-progress: 10000
+    points: 50
+    item:
+      material: paper
+      name: '{#27F5B0}⛏ &lQUEST: &f&lTree puncher'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7break {#F5E027}%required_progress%x Birch Logs &7or {#F5E027}Cherry Logs'
+      - '&7or {#F5E027}Dark Oak Logs &7or {#F5E027}Jungle Logs &7or {#F5E027}Mangrove Logs'
+      - '&7or {#F5E027}Oak Logs &7or {#F5E027}Acacia Logs &7or {#F5E027}Pale Oak Logs'
+      - '&7or {#F5E027}Spruce Logs'
+      - ''
+      - '{#27F5B0}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f50x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  '1_2':
+    type: kill-mob
+    variable: zombie
+    name: Week 1 - Apocalypse Survivor
+    required-progress: 800
+    points: 50
+    item:
+      material: paper
+      name: '{#27F5B0}⛏ &lQUEST: &f&lApocalypse Survivor'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7slay {#F5E027}%required_progress%x Zombies'
+      - ''
+      - '{#27F5B0}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f50x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  '1_3':
+    type: shear
+    name: Week 1 - Wool Gatherer
+    required-progress: 500
+    points: 50
+    item:
+      material: paper
+      name: '{#27F5B0}⛏ &lQUEST: &f&lWool Gatherer'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7shear {#F5E027}%required_progress%x sheep'
+      - ''
+      - '{#27F5B0}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f50x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  '1_4':
+    type: sneak
+    name: Week 1 - Sneaky Pete
+    required-progress: 1000
+    points: 50
+    item:
+      material: paper
+      name: '{#27F5B0}⛏ &lQUEST: &f&lSneaky Pete'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7sneak {#F5E027}%required_progress%x blocks'
+      - ''
+      - '{#27F5B0}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f50x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  '1_5':
+    type: block-break
+    variable: acacia_leaves OR azalea_leaves OR birch_leaves OR cherry_leaves OR dark_oak_leaves OR flowering_azalea_leaves OR jungle_leaves OR mangrove_leaves OR oak_leaves OR pale_oak_leaves OR spruce_leaves
+    name: Week 1 - Bud Break
+    required-progress: 3000
+    points: 50
+    item:
+      material: paper
+      name: '{#27F5B0}⛏ &lQUEST: &f&lBud Break'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7break {#F5E027}%required_progress%x Leaves'
+      - '{#27F5B0}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f50x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  '1_6':
+    type: kill-mob
+    variable: salmon
+    name: Week 1 - Grizzly Bear
+    required-progress: 250
+    points: 50
+    item:
+      material: paper
+      name: '{#27F5B0}⛏ &lQUEST: &f&lGrizzly Bear'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7slay {#F5E027}%required_progress%x salmon'
+      - ''
+      - '{#27F5B0}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f50x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  '1_7':
+    type: craft
+    variable: acacia_button OR bamboo_button OR birch_button OR cherry_button OR crimson_button OR dark_oak_button OR jungle_button OR mangrove_button OR oak_button OR pale_oak_button OR polished_blackstone_button OR spruce_button OR stone_button OR warped_button
+    name: Week 1 - Button Masher
+    required-progress: 3000
+    points: 50
+    item:
+      material: paper
+      name: '{#27F5B0}⛏ &lQUEST: &f&lButton Masher'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7craft {#F5E027}%required_progress%x Acacia Buttons &7or {#F5E027}Bamboo Buttons'
+      - '&7or {#F5E027}Birch Buttons &7or {#F5E027}Cherry Buttons'
+      - '&7or {#F5E027}Crimson Buttons &7or {#F5E027}Dark Oak Buttons'
+      - '&7or {#F5E027}Jungle Buttons &7or {#F5E027}Mangrove Buttons &7or {#F5E027}Oak Buttons'
+      - '&7or {#F5E027}Pale Oak Buttons &7or {#F5E027}Polished Blackstone Buttons'
+      - '&7or {#F5E027}Spruce Buttons &7or {#F5E027}Stone Buttons &7or {#F5E027}Warped Buttons'
+      - ''
+      - '{#27F5B0}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f50x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+  '1_8':
+    type: kill-mob
+    variable: creaking
+    name: Week 1 - Ent Exterminator
+    required-progress: 500
+    points: 50
+    item:
+      material: paper
+      name: '{#27F5B0}⛏ &lQUEST: &f&lEnt Exterminator'
+      lore:
+      - ''
+      - '&8■ &7To complete this quest, you must'
+      - '&7slay {#F5E027}%required_progress%x Creakings'
+      - ''
+      - '{#27F5B0}ⓘ &lINFORMATION'
+      - '&8■ &7Points: &f50x'
+      - '&8■ &7Progress: &a%total_progress%&8/&c%required_progress%'
+actions-version: 2
