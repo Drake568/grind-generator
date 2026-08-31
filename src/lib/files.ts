@@ -9,16 +9,9 @@ export interface QuestFile {
   week?: number
 }
 
-/**
- * The server only reads daily and weekly quest files, so marathon quests ride
- * along at the top of week 1. They keep their own tier, ids (`mar_1`) and
- * template — only the file they land in is shared.
- */
-export const MARATHON_HOST_WEEK = 1
-
 export function fileIdFor(tier: Tier, week?: number): string {
   if (tier === 'daily') return 'daily'
-  if (tier === 'marathon') return `week-${MARATHON_HOST_WEEK}`
+  if (tier === 'marathon') return 'marathon'
   return `week-${week ?? 1}`
 }
 
@@ -26,6 +19,7 @@ export function questFiles(settings: Settings): QuestFile[] {
   const weeks = Array.from({ length: Math.max(1, settings.weekCount) }, (_, i) => i + 1)
   return [
     { id: 'daily', fileName: 'daily-quests.yml', label: 'Daily', tier: 'daily' as Tier },
+    { id: 'marathon', fileName: 'week-0-quests.yml', label: 'Marathon', tier: 'marathon' as Tier },
     ...weeks.map((week) => ({
       id: `week-${week}`,
       fileName: `week-${week}-quests.yml`,
@@ -37,40 +31,27 @@ export function questFiles(settings: Settings): QuestFile[] {
 }
 
 export interface Placement {
-  /** Matches a QuestFile id for weekly/daily; 'marathon' is its own choice. */
+  /** Matches a QuestFile id. */
   id: string
   label: string
   tier: Tier
   week?: number
 }
 
-/** Everywhere the user picks where a quest goes. Marathon is a tier, not a file. */
+/** Everywhere the user picks where a quest goes. */
 export function placements(settings: Settings): Placement[] {
-  const files = questFiles(settings)
-  return [
-    { id: 'daily', label: 'Daily', tier: 'daily' },
-    {
-      id: 'marathon',
-      label: `Marathon (in week ${MARATHON_HOST_WEEK})`,
-      tier: 'marathon',
-    },
-    ...files
-      .filter((f) => f.tier === 'weekly')
-      .map((f) => ({ id: f.id, label: f.label, tier: f.tier, week: f.week })),
-  ]
+  return questFiles(settings).map((f) => ({ id: f.id, label: f.label, tier: f.tier, week: f.week }))
 }
 
 export function placementIdFor(quest: Quest): string {
-  if (quest.tier === 'marathon') return 'marathon'
   return fileIdFor(quest.tier, quest.week)
 }
 
-/** Quests belonging to a file, marathon ones first in the week that hosts them. */
+/** Quests belonging to a file. */
 export function questsInFile(quests: Quest[], file: QuestFile): Quest[] {
   if (file.tier === 'daily') return quests.filter((q) => q.tier === 'daily')
-  const weekly = quests.filter((q) => q.tier === 'weekly' && q.week === file.week)
-  if (file.week !== MARATHON_HOST_WEEK) return weekly
-  return [...quests.filter((q) => q.tier === 'marathon'), ...weekly]
+  if (file.tier === 'marathon') return quests.filter((q) => q.tier === 'marathon')
+  return quests.filter((q) => q.tier === 'weekly' && q.week === file.week)
 }
 
 export function totalPoints(quests: Quest[]): number {

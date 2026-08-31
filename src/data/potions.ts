@@ -1,0 +1,23 @@
+/** Bukkit `PotionType` enum values — the base potion, independent of isExtended/isUpgraded. */
+export const POTION_TYPES = [
+  'WATER',
+  'MUNDANE',
+  'THICK',
+  'AWKWARD',
+  'NIGHT_VISION',
+  'INVISIBILITY',
+  'LEAPING',
+  'FIRE_RESISTANCE',
+  'SWIFTNESS',
+  'SLOWNESS',
+  'TURTLE_MASTER',
+  'WATER_BREATHING',
+  'HEALING',
+  'HARMING',
+  'POISON',
+  'REGENERATION',
+  'STRENGTH',
+  'WEAKNESS',
+  'LUCK',
+  'SLOW_FALLING',
+] as const

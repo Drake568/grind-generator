@@ -127,12 +127,19 @@ describe('week 1 fixture specifics', () => {
     expect(weekly.every((q) => q.tier === 'weekly' && q.week === 1)).toBe(true)
   })
 
-  it('puts marathon quests back at the top of the file', () => {
+  it('keeps marathon quests out of the weekly file and in their own', () => {
     const { quests } = parseFile(text)
-    const file = { id: 'week-1', fileName: 'week-1-quests.yml', label: 'Week 1', tier: 'weekly' as const, week: 1 }
-    const ordered = questsInFile(quests, file)
-    expect(ordered.slice(0, 5).map((q) => q.key)).toEqual(['mar_1', 'mar_2', 'mar_3', 'mar_4', 'mar_5'])
-    expect(ordered[5].key).toBe('1_1')
+    const week1 = { id: 'week-1', fileName: 'week-1-quests.yml', label: 'Week 1', tier: 'weekly' as const, week: 1 }
+    const marathon = { id: 'marathon', fileName: 'week-0-quests.yml', label: 'Marathon', tier: 'marathon' as const }
+
+    expect(questsInFile(quests, week1).map((q) => q.key)).not.toContain('mar_1')
+    expect(questsInFile(quests, marathon).map((q) => q.key)).toEqual([
+      'mar_1',
+      'mar_2',
+      'mar_3',
+      'mar_4',
+      'mar_5',
+    ])
   })
 
   it('reads a variable-less quest as "any"', () => {

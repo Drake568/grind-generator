@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useGrind } from '../store/useGrind'
 import { getAction, type VariableKind } from '../data/actions'
+import { POTION_TYPES } from '../data/potions'
 import { createQuest } from '../lib/factory'
 import { applyTemplate, buildStepInfo } from '../lib/templates'
 import { fileIdFor, placementIdFor, placements } from '../lib/files'
@@ -331,42 +332,67 @@ function VariableInput({
 
   if (kind === 'root') {
     const root = quest.variableRoot ?? {}
+    const setKey = (key: string, value: string | undefined) => {
+      const next = { ...root }
+      if (value === undefined) delete next[key]
+      else next[key] = value
+      onRoot(Object.keys(next).length ? next : undefined)
+    }
+
     return (
       <Field
         label="Variable (sub-map)"
         hint="Written as a nested map, e.g. root: carrots{age:7}"
       >
         <div className="space-y-2">
-          {Object.entries(root).map(([key, value]) => (
-            <div key={key} className="flex gap-2">
-              <TextInput
-                value={key}
-                className="w-32"
-                onChange={(e) => {
-                  const next = { ...root }
-                  delete next[key]
-                  next[e.target.value] = value
-                  onRoot(next)
-                }}
-              />
-              <TextInput
-                value={value}
-                onChange={(e) => onRoot({ ...root, [key]: e.target.value })}
-              />
-              <Button
-                size="sm"
-                variant="ghost"
-                onClick={() => {
-                  const next = { ...root }
-                  delete next[key]
-                  onRoot(Object.keys(next).length ? next : undefined)
-                }}
+          {quest.type === 'brew' && (
+            <div className="flex gap-2">
+              <span className="w-32 shrink-0 self-center text-xs text-ink-400">Potion type</span>
+              <Select
+                value={root.root ?? ''}
+                onChange={(e) => setKey('root', e.target.value || undefined)}
               >
-                ✕
-              </Button>
+                <option value="">any potion</option>
+                {POTION_TYPES.map((type) => (
+                  <option key={type} value={type}>
+                    {type}
+                  </option>
+                ))}
+              </Select>
             </div>
-          ))}
-          <Button size="sm" onClick={() => onRoot({ ...root, root: '' })}>
+          )}
+          {Object.entries(root)
+            .filter(([key]) => !(quest.type === 'brew' && key === 'root'))
+            .map(([key, value]) => (
+              <div key={key} className="flex gap-2">
+                <TextInput
+                  value={key}
+                  className="w-32"
+                  onChange={(e) => {
+                    const next = { ...root }
+                    delete next[key]
+                    next[e.target.value] = value
+                    onRoot(next)
+                  }}
+                />
+                <TextInput
+                  value={value}
+                  onChange={(e) => onRoot({ ...root, [key]: e.target.value })}
+                />
+                <Button
+                  size="sm"
+                  variant="ghost"
+                  onClick={() => {
+                    const next = { ...root }
+                    delete next[key]
+                    onRoot(Object.keys(next).length ? next : undefined)
+                  }}
+                >
+                  ✕
+                </Button>
+              </div>
+            ))}
+          <Button size="sm" onClick={() => setKey(quest.type === 'brew' ? '' : 'root', '')}>
             + key
           </Button>
         </div>

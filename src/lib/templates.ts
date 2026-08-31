@@ -187,7 +187,7 @@ function objectiveLines(quest: Quest, settings: Settings, template: TierTemplate
     ...nouns.slice(1).map((noun) => `&7or ${hl}${noun}`),
   ]
   if (nouns.length) {
-    if (quest.type.includes('shopguiplus') || quest.type.includes('economyshopgui')) {
+    if (quest.type.includes('shopguiplus')) {
       segments.push('&7at /shop.')
     } else if (/crates?_open|open_(crate|treasure|envoy)/.test(quest.type)) {
       segments.push('&7at &2/crates')

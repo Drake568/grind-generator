@@ -1,7 +1,7 @@
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useMemo, useState } from 'react'
 import { useGrind } from '../store/useGrind'
-import { MARATHON_HOST_WEEK, placements, questFiles, questsInFile, totalPoints } from '../lib/files'
+import { placements, questFiles, questsInFile, totalPoints } from '../lib/files'
 import { validateFile } from '../lib/validate'
 import { Badge, Button, Card, EmptyState, Select, TextInput } from '../components/ui'
 import { ItemIcon } from '../components/ItemIcon'
@@ -33,7 +33,6 @@ export function FileView() {
     return <EmptyState title="No such file">That file is not part of this grind.</EmptyState>
   }
 
-  const hostsMarathon = file.tier === 'weekly' && file.week === MARATHON_HOST_WEEK
   const needle = filter.trim().toLowerCase()
   const shown = needle
     ? inFile.filter(
@@ -63,21 +62,9 @@ export function FileView() {
           placeholder="Filter quests…"
           className="w-56"
         />
-        <Button
-          size="sm"
-          onClick={() => {
-            renumberFile(file.tier, file.week)
-            // Marathon quests share this file but keep their own `mar_N` run.
-            if (hostsMarathon) renumberFile('marathon')
-          }}
-        >
+        <Button size="sm" onClick={() => renumberFile(file.tier, file.week)}>
           Renumber ids
         </Button>
-        {hostsMarathon && (
-          <Link to="/quest/new?tier=marathon">
-            <Button size="sm">+ Marathon</Button>
-          </Link>
-        )}
         <Link to={`/quest/new?tier=${file.tier}${file.week ? `&week=${file.week}` : ''}`}>
           <Button size="sm" variant="primary">
             + Quest
@@ -151,7 +138,6 @@ function QuestRow({
     <Card className={quest.enabled ? 'p-2' : 'p-2 opacity-45'}>
       <div className="flex items-center gap-3">
         <span className="w-14 shrink-0 text-right font-mono text-xs text-ink-400">{quest.key}</span>
-        {quest.tier === 'marathon' && <Badge tone="warn">marathon</Badge>}
         <ItemIcon id={quest.item.material} size={24} />
         <button type="button" onClick={onOpen} className="min-w-0 flex-1 text-left">
           <span className="block truncate text-sm font-medium">{quest.name}</span>

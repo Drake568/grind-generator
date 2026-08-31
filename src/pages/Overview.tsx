@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useGrind } from '../store/useGrind'
-import { MARATHON_HOST_WEEK, questFiles, questsInFile, totalPoints, typeBreakdown } from '../lib/files'
+import { questFiles, questsInFile, totalPoints, typeBreakdown } from '../lib/files'
 import { countBySeverity, validateFile } from '../lib/validate'
 import { Badge, Button, Card, Field, TextInput } from '../components/ui'
 import { ItemIcon } from '../components/ItemIcon'
@@ -54,7 +54,6 @@ export function Overview() {
           const counts = countBySeverity(issues)
           const breakdown = typeBreakdown(inFile)
           const disabled = inFile.filter((q) => !q.enabled).length
-          const marathon = inFile.filter((q) => q.tier === 'marathon').length
 
           return (
             <Card key={file.id} className="flex flex-col p-4">
@@ -62,11 +61,6 @@ export function Overview() {
                 <div>
                   <h2 className="text-base font-semibold">{file.label}</h2>
                   <p className="font-mono text-xs text-ink-400">{file.fileName}</p>
-                  {marathon > 0 && (
-                    <p className="mt-1 text-xs text-gold-400">
-                      includes {marathon} marathon quest{marathon === 1 ? '' : 's'}
-                    </p>
-                  )}
                 </div>
                 <div className="flex flex-col items-end gap-1">
                   {counts.errors > 0 && <Badge tone="bad">{counts.errors} errors</Badge>}
@@ -111,11 +105,6 @@ export function Overview() {
                     + Quest
                   </Button>
                 </Link>
-                {file.week === MARATHON_HOST_WEEK && (
-                  <Link to="/quest/new?tier=marathon">
-                    <Button size="sm">+ Marathon</Button>
-                  </Link>
-                )}
               </div>
             </Card>
           )
